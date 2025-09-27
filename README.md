@@ -15,7 +15,7 @@ As a part of VSDIAT **week 0** task is focused towards installing the required o
 ## Open-Source Tools Used
 
 | **Logo** | **Tool** | **Role in Project** |
-| :--: | :--- | :--- |
+| :--: | :---: | :--- |
 | <a href="https://github.com/steveicarus/iverilog"><img src="./media/icarus-verilog-logo.png" width="60" alt="Icarus Verilog"></a> | **Icarus Verilog** | Our trusty Verilog simulator for running initial tests and debugging our RTL code. |
 | <a href="https://github.com/YosysHQ/yosys"><img src="./media/yosys-logo.webp" width="50" alt="Yosys"></a> | **Yosys** | The synthesis powerhouse. Yosys transforms our human-readable Verilog into a netlist of logic gates. |
 | <a href="https://github.com/gtkwave/gtkwave"><img src="./media/gtkwave-logo.jpeg" width="50" alt="GTKWave"></a> | **GTKWave** | The go-to wave viewer to visualize simulation outputs and dive deep into the processor's signals. |
@@ -38,7 +38,7 @@ $ sudo apt install iverilog
 ```
 
 | Updating the local package index | Installing Icarus Verilog |
-|:---------------:|:---------------:
+|:---------------:|:---------------:|
 | <img src="./media/iverilog-update.png" width="400"> | <img src="./media/iverilog-install.png" width="400"> |
 
 ---
